@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+--Red-400: hsl(0, 100%, 74%); 
+--Green-400: hsl(154, 59%, 51%);
+--Purple-700: hsl(248, 32%, 49%);
+--Gray-900: hsl(249, 10%, 26%) ;
+--Purple-350: hsl(246, 25%, 77%)
+}
+
+body{
+    background-color: var(--Red-400);
+    background-image: url(images/bg-intro-desktop.png);
+    min-height: 100vh;  
+    font-size: 16px;
+    font-family:  "Poppins", sans-serif;
+   
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   min-height: 100vh;
+    padding: 0 8rem;
+    gap: 8rem;
+    
+
+}
+.left-wrapper{
+    flex:1;
+    
+
+}
+.right-wrapper{
+    flex:1;
+    
+
+}
+
+.left-wrapper h1{
+    color: white;
+    font-size: 4rem;
+    line-height: 4rem;
+    padding-bottom: 2rem;
+    font-weight: 700;
+}
+
+.left-wrapper p{
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+    
+}
+
+form{
+    background-color: white;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.15);
+    
+}
+form input{
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid var(--Purple-350);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    
+}
+
+.banner{
+    background-color: var(--Purple-700);
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    padding: 1rem 2rem;
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.15) ;
+    margin-bottom: 2rem;
+}
+.banner p {
+    font-weight: 400;
+}
+
+form button{
+    width: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 1rem;
+    background-color: var(--Green-400);
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 4px 0  hsl(154, 59%, 40%);
+    color: white;
+    margin-bottom: 1rem;
+}
+
+form button:hover{
+    background-color: hsl(154, 59%, 61%);
+}
+
+form p {
+    color: var(--Purple-350);
+    font-size: .7rem;
+    text-align: center;
+
+}
+form p a{
+    color: var(--Red-400);
+    font-weight: 700;
+    text-decoration: none;
+}
+.error-message{
+display: none;
+      color: var(--Red-400);
+      font-size: 0.7rem;
+      font-style: italic;
+      text-align: right;
+      margin-top: 0.25rem;
+}
+.input-group{
+    margin-bottom: 1rem;
+}
+.input-group.error input {
+      border-color: var(--Red-400);
+      background-image: url(images/icon-error.svg);
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 3rem;
+  }
+   .input-group.error .error-message {
+      display: block;
+  }
+
+@media (max-width: 700px) {
+    body {
+        width: 100%;
+        background-image: url(images/bg-intro-mobile.png);
+    }
+    .wrapper{
+        flex-direction: column;
+        padding: 4rem 1.5rem;
+        gap: 4rem;
+    }
+    .left-wrapper{
+        text-align: center;
+    }
+    .left-wrapper h1{
+        font-size: 2rem;
+        line-height: 2rem;
+    }
+    form{
+        padding: 1.5rem;
+    }
+}
